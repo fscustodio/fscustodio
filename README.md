@@ -1,26 +1,26 @@
-<img src="assets/capa.svg" width="100%" alt="Serra desenhada com os quadradinhos do gráfico de contribuições">
+<img src="assets/capa.svg" width="100%" alt="Mountain range drawn with contribution graph squares">
 
-Faço software que tira trabalho manual do caminho, como comparar versões de um contrato ou fechar as horas do mês.
+I build software that takes manual work out of the way, like comparing contract versions or closing the month's timesheets.
 
-Nas horas vagas, [corrijo problemas em projetos open source](https://github.com/search?q=author%3Afscustodio+-user%3Afscustodio+is%3Apr&type=pullrequests), de finanças pessoais a gestão de abrigos de animais.
+In my spare time, I [fix problems in open source projects](https://github.com/search?q=author%3Afscustodio+-user%3Afscustodio+is%3Apr&type=pullrequests), from personal finance to animal shelter management.
 
-## Projetos
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/segurodoc.svg" width="100%" alt="Contrato revisado virando uma tabela De/Para">
+<img src="assets/segurodoc.svg" width="100%" alt="Reviewed contract turning into a before/after table">
 <h3>SeguroDoc Automator</h3>
-<p>Lê as marcações de revisão de um contrato em Word e gera a tabela "De/Para" em DOCX, PDF e HTML.</p>
-<p>Node.js, Express, Prisma, PostgreSQL e Angular. Código privado.</p>
+<p>Reads the tracked changes in a Word contract and generates a before/after table in DOCX, PDF and HTML.</p>
+<p>Node.js, Express, Prisma, PostgreSQL and Angular. Private code.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/timesheet.svg" width="100%" alt="Semana de trabalho dividida em blocos de horas">
+<img src="assets/timesheet.svg" width="100%" alt="Work week split into blocks of hours">
 <h3>Timesheet App</h3>
-<p>Registro de horas por cliente, com calendário e relatórios em Excel.</p>
-<p>React e Firebase. Código privado.</p>
+<p>Tracks hours per client, with a calendar and Excel reports.</p>
+<p>React and Firebase. Private code.</p>
 </td>
 </tr>
 </table>
 
-No trabalho, automatizo processos de empresas na plataforma ServiceNow.
+At work, I automate business processes on the ServiceNow platform.
