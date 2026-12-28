@@ -1,19 +1,8 @@
 <img src="assets/capa.svg" width="100%" alt="Serra desenhada com os quadradinhos do gráfico de contribuições">
 
-Programo principalmente em TypeScript e JavaScript, com Node.js no backend e React ou Angular no frontend. Nas horas vagas, [contribuo com projetos open source](https://github.com/search?q=author%3Afscustodio+-user%3Afscustodio+is%3Apr&type=pullrequests).
+Faço software que tira trabalho manual do caminho, como comparar versões de um contrato ou fechar as horas do mês.
 
-<p>
-<img src="assets/typescript.svg" height="34" alt="TypeScript">
-<img src="assets/javascript.svg" height="34" alt="JavaScript">
-<img src="assets/nodedotjs.svg" height="34" alt="Node.js">
-<img src="assets/react.svg" height="34" alt="React">
-<img src="assets/angular.svg" height="34" alt="Angular">
-<img src="assets/express.svg" height="34" alt="Express">
-<img src="assets/prisma.svg" height="34" alt="Prisma">
-<img src="assets/postgresql.svg" height="34" alt="PostgreSQL">
-<img src="assets/firebase.svg" height="34" alt="Firebase">
-<img src="assets/docker.svg" height="34" alt="Docker">
-</p>
+Nas horas vagas, [corrijo problemas em projetos open source](https://github.com/search?q=author%3Afscustodio+-user%3Afscustodio+is%3Apr&type=pullrequests), de finanças pessoais a gestão de abrigos de animais.
 
 ## Projetos
 
@@ -34,4 +23,4 @@ Programo principalmente em TypeScript e JavaScript, com Node.js no backend e Rea
 </tr>
 </table>
 
-No trabalho, desenvolvo em JavaScript na plataforma ServiceNow.
+No trabalho, automatizo processos de empresas na plataforma ServiceNow.
