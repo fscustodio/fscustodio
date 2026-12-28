@@ -1,4 +1,4 @@
-<img src="assets/capa.svg" width="100%" alt="Felipe Custódio, desenvolvedor de software. Uma serra desenhada com os quadradinhos do gráfico de contribuições.">
+<img src="assets/capa.svg" width="100%" alt="Serra desenhada com os quadradinhos do gráfico de contribuições">
 
 Programo principalmente em TypeScript e JavaScript, com Node.js no backend e React ou Angular no frontend. Nas horas vagas, [contribuo com projetos open source](https://github.com/search?q=author%3Afscustodio+-user%3Afscustodio+is%3Apr&type=pullrequests).
 
